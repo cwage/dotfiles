@@ -310,8 +310,9 @@ awful.screen.connect_for_each_screen(function(s)
         style   = {
             bg_normal = "#eee8d5",
             fg_normal = "#222222",
-            bg_focus  = "#eee8d5",
+            bg_focus  = "#93a1a1",
             fg_focus  = "#222222",
+            font_focus = "DejaVu Sans Bold " .. font_size,
         }
     }
 
