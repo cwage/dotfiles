@@ -1,0 +1,8 @@
+# Global gitignore (git reads ~/.config/git/ignore by default).
+# For personal tooling files that other people's repos should not have to
+# ignore on my behalf. To commit one of these in a repo that wants it, use
+# `git add -f` once; tracked files are unaffected by ignore rules.
+
+# direnv
+.envrc
+.direnv/

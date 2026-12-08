@@ -45,6 +45,8 @@ in
       # Git — identity lives in ~/.gitconfig.local (included from .gitconfig)
       home.file.".gitconfig".source = "${dotfilesPath}/.gitconfig";
       home.file.".gitignore".source = "${dotfilesPath}/.gitignore";
+      # Global ignore: git's default location, so no core.excludesFile needed.
+      home.file.".config/git/ignore".source = "${dotfilesPath}/.config/git/ignore";
 
       # Tmux
       home.file.".tmux.conf".source = "${dotfilesPath}/.tmux.conf";
